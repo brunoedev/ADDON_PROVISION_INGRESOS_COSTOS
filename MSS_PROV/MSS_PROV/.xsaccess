@@ -1,0 +1,5 @@
+{
+    "anonymous_connection":"MSS_PROV::anonConn",
+    "exposed" : true,
+    "authentication" : null
+}
