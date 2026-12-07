@@ -1,0 +1,182 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace SERVICIO_WINDOWS_ASIENTO_EXTORNO.entity
+{
+    public class JournalEntriesBean
+    {
+        //public string odatametadata { get; set; }
+        public string ReferenceDate { get; set; }
+        public string Memo { get; set; }
+        public object Reference { get; set; }
+        public object Reference2 { get; set; }
+        public object TransactionCode { get; set; }
+        public object ProjectCode { get; set; }
+        public string TaxDate { get; set; }
+        public int JdtNum { get; set; }
+        public object Indicator { get; set; }
+        public string UseAutoStorno { get; set; }
+        public object StornoDate { get; set; }
+        public object VatDate { get; set; }
+        public int Series { get; set; }
+        public string StampTax { get; set; }
+        public string DueDate { get; set; }
+        public string AutoVAT { get; set; }
+        public int Number { get; set; }
+        public object FolioNumber { get; set; }
+        public object FolioPrefixString { get; set; }
+        public string ReportEU { get; set; }
+        public string Report347 { get; set; }
+        public string Printed { get; set; }
+        public object LocationCode { get; set; }
+        public string OriginalJournal { get; set; }
+        public int Original { get; set; }
+        public string BaseReference { get; set; }
+        public string BlockDunningLetter { get; set; }
+        public string AutomaticWT { get; set; }
+        public float WTSum { get; set; }
+        public float WTSumSC { get; set; }
+        public float WTSumFC { get; set; }
+        public object SignatureInputMessage { get; set; }
+        public object SignatureDigest { get; set; }
+        public object CertificationNumber { get; set; }
+        public object PrivateKeyVersion { get; set; }
+        public string Corisptivi { get; set; }
+        public object Reference3 { get; set; }
+        public object DocumentType { get; set; }
+        public string DeferredTax { get; set; }
+        public object BlanketAgreementNumber { get; set; }
+        public object OperationCode { get; set; }
+        public string ResidenceNumberType { get; set; }
+        public string ECDPostingType { get; set; }
+        public object ExposedTransNumber { get; set; }
+        public object PointOfIssueCode { get; set; }
+        public object Letter { get; set; }
+        public object FolioNumberFrom { get; set; }
+        public object FolioNumberTo { get; set; }
+        public string IsCostCenterTransfer { get; set; }
+        public object ReportingSectionControlStatementVAT { get; set; }
+        public string ExcludeFromTaxReportControlStatementVAT { get; set; }
+        public object SAPPassport { get; set; }
+        public object Cig { get; set; }
+        public object Cup { get; set; }
+        public string AdjustTransaction { get; set; }
+        //public object AttachmentEntry { get; set; }
+        public string U_MSS_IC_PROIC { get; set; }
+        public string U_MSS_IC_TASIC { get; set; }
+        public string U_MSS_IC_CODIC { get; set; }
+        //public object U_MSSL_NOP { get; set; }
+        //public object U_MSS_Lot { get; set; }
+        //public object U_MSS_NO { get; set; }
+        //public object U_MSS_DocEntry { get; set; }
+        //public object U_MSS_CuentaO { get; set; }
+        //public object U_MSS_CuentaD { get; set; }
+        //public object U_MSS_PT { get; set; }
+        //public object U_MSS_CardCode { get; set; }
+        //public object U_MSS_MetP { get; set; }
+        //public string U_MSS_StatusP { get; set; }
+        //public object U_MSS_FormaP { get; set; }
+        //public object U_MSS_NroChk { get; set; }
+        //public object U_MSS_PR { get; set; }
+        //public object U_MSS_TD { get; set; }
+        //public object U_MSS_ND { get; set; }
+        //public object U_MSS_OPDet { get; set; }
+        //public object U_MSS_PAGOLIQ { get; set; }
+        //public object U_MSSL_PCD { get; set; }
+        //public object U_MSS_ORPT { get; set; }
+        //public string U_SCR_TOS { get; set; }
+        //public object U_SCR_COS { get; set; }
+        //public object U_SCR_COP { get; set; }
+        //public object U_SCR_URN { get; set; }
+        //public string U_SCR_MGD { get; set; }
+        //public object U_SCR_MMI { get; set; }
+        //public object U_MSS_COM_FI { get; set; }
+        public List<Journalentryline> JournalEntryLines { get; set; }
+        //public object[] WithholdingTaxDataCollection { get; set; }
+        //public object[] ElectronicProtocols { get; set; }
+    }
+
+    public class Journalentryline
+    {
+        public int Line_ID { get; set; }
+        public string AccountCode { get; set; }
+        public decimal Debit { get; set; }
+        public decimal Credit { get; set; }
+        public decimal FCDebit { get; set; }
+        public decimal FCCredit { get; set; }
+        public object FCCurrency { get; set; }
+        //public string DueDate { get; set; }
+        public string ShortName { get; set; }
+        //public string ContraAccount { get; set; }
+        public string LineMemo { get; set; }
+        public string U_MSS_IC_LINUM { get; set; }
+        //public string ReferenceDate1 { get; set; }
+        //public object ReferenceDate2 { get; set; }
+        public object Reference1 { get; set; }
+        public string U_MSS_RUCSN { get; set; }
+        public string U_MSS_NOMSN { get; set; }
+        public object Reference2 { get; set; }
+        public object ProjectCode { get; set; }
+        public object CostingCode { get; set; }
+        //public string TaxDate { get; set; }
+        //public float BaseSum { get; set; }
+        //public object TaxGroup { get; set; }
+        public decimal DebitSys { get; set; }
+        public decimal CreditSys { get; set; }
+        //public object VatDate { get; set; }
+        //public string VatLine { get; set; }
+        //public float SystemBaseAmount { get; set; }
+        //public float VatAmount { get; set; }
+        //public float SystemVatAmount { get; set; }
+        //public float GrossValue { get; set; }
+        public object AdditionalReference { get; set; }
+        //public object CheckAbs { get; set; }
+        public object CostingCode2 { get; set; }
+        public object CostingCode3 { get; set; }
+        public object CostingCode4 { get; set; }
+        //public object TaxCode { get; set; }
+        //public string TaxPostAccount { get; set; }
+        public object CostingCode5 { get; set; }
+        //public object Project { get; set; }
+        //public object LocationCode { get; set; }
+        //public string ControlAccount { get; set; }
+        //public float EqualizationTaxAmount { get; set; }
+        //public float SystemEqualizationTaxAmount { get; set; }
+        //public float TotalTax { get; set; }
+        //public float SystemTotalTax { get; set; }
+        //public string WTLiable { get; set; }
+        //public string WTRow { get; set; }
+        //public string PaymentBlock { get; set; }
+        //public object BlockReason { get; set; }
+        //public object FederalTaxID { get; set; }
+        //public object BPLID { get; set; }
+        //public object BPLName { get; set; }
+        //public object VATRegNum { get; set; }
+        //public string PaymentOrdered { get; set; }
+        //public object ExposedTransNumber { get; set; }
+        //public int DocumentArray { get; set; }
+        //public int DocumentLine { get; set; }
+        //public object CostElementCode { get; set; }
+        //public object Cig { get; set; }
+        //public object Cup { get; set; }
+        //public object IncomeClassificationCategory { get; set; }
+        //public object IncomeClassificationType { get; set; }
+        //public object ExpensesClassificationCategory { get; set; }
+        //public object ExpensesClassificationType { get; set; }
+        //public object VATClassificationCategory { get; set; }
+        //public object VATClassificationType { get; set; }
+        //public object VATExemptionCause { get; set; }
+        //public object U_MSSL_CSN { get; set; }
+        //public object U_MSSL_RDOC { get; set; }
+        //public string U_MSSL_ADG { get; set; }
+        //public object U_MSSL_CAD { get; set; }
+        //public string U_MSSL_TAS { get; set; }
+        //public object U_SCR_ADJ { get; set; }
+        //public object U_MSS_PR_LOTE { get; set; }
+        //public object[] CashFlowAssignments { get; set; }
+    }
+
+}

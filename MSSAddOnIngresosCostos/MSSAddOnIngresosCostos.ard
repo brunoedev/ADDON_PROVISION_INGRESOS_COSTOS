@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AddOnRegData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" SlientInstallation="No" SlientUpgrade="No" Partnernmsp="MSS" SchemaVersion="3.0" Type="" MultipleVersion="false" OnDemand="" OnPremise="" ExtName="MSS AddOn Prov. Ingreso y Gasto 3.0.1.5" ExtVersion="3.0.1.5" Contdata="www.seidor.com" Partner="MSS Seidor Perú SAC" DBType="HANA" ClientType="W">
+  <Validity>
+    <SBOCompatibility>
+      <Version From="" To="" />
+    </SBOCompatibility>
+  </Validity>
+  <Configuration>
+    <Repository>
+      <Properties />
+    </Repository>
+    <Deployment>
+      <Properties />
+    </Deployment>
+    <Assignment>
+      <Properties />
+    </Assignment>
+  </Configuration>
+  <Addons>
+    <Addon Name="" Group="" ForceFlag="" Visible="" AutoAssign="" SelfUpgrd="">
+      <x86 AddonExe="C:\Users\jdelacruz\source\repos\ADDON_PROVISION_INGRESOS_COSTOS\MSSAddOnIngresosCostos\MSSAddOnIngresosCostos\bin\Debug\MSSAddOnIngresosCostos.exe" AddonSig="">
+        <Installation>
+          <Files>
+            <File FileName="log4net.dll">
+              <Actions />
+            </File>
+            <File FileName="log4net.xml">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.b1s">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.exe">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.exe.config">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.pdb">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="stdole.dll">
+              <Actions />
+            </File>
+            <File FileName="Log\log.json">
+              <Actions />
+            </File>
+            <File FileName="recursos\mss.ico">
+              <Actions />
+            </File>
+          </Files>
+        </Installation>
+        <Uninstallation>
+          <Files>
+            <File FileName="log4net.dll">
+              <Actions />
+            </File>
+            <File FileName="log4net.xml">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.b1s">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.exe">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.exe.config">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.pdb">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="stdole.dll">
+              <Actions />
+            </File>
+            <File FileName="Log\log.json">
+              <Actions />
+            </File>
+            <File FileName="recursos\mss.ico">
+              <Actions />
+            </File>
+          </Files>
+        </Uninstallation>
+      </x86>
+      <x64 AddonExe="C:\Users\jdelacruz\source\repos\ADDON_PROVISION_INGRESOS_COSTOS\MSSAddOnIngresosCostos\MSSAddOnIngresosCostos\bin\Debug\MSSAddOnIngresosCostos.exe" AddonSig="">
+        <Installation>
+          <Files>
+            <File FileName="log4net.dll">
+              <Actions />
+            </File>
+            <File FileName="log4net.xml">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.b1s">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.exe">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.exe.config">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.pdb">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="stdole.dll">
+              <Actions />
+            </File>
+            <File FileName="Log\log.json">
+              <Actions />
+            </File>
+            <File FileName="recursos\mss.ico">
+              <Actions />
+            </File>
+          </Files>
+        </Installation>
+        <Uninstallation>
+          <Files>
+            <File FileName="log4net.dll">
+              <Actions />
+            </File>
+            <File FileName="log4net.xml">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.b1s">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.exe">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.exe.config">
+              <Actions />
+            </File>
+            <File FileName="MSSAddOnIngresosCostos.pdb">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="stdole.dll">
+              <Actions />
+            </File>
+            <File FileName="Log\log.json">
+              <Actions />
+            </File>
+            <File FileName="recursos\mss.ico">
+              <Actions />
+            </File>
+          </Files>
+        </Uninstallation>
+      </x64>
+    </Addon>
+  </Addons>
+  <XApps>
+    <XApp Name="" Path="" FileName="" />
+  </XApps>
+  <UDQs>
+    <UDQ udqname="">
+      <Hana FileName="" />
+    </UDQ>
+  </UDQs>
+</AddOnRegData>

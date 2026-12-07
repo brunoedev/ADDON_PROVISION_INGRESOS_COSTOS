@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="BF_HANA_QUERY_EJEMPLO" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\busquedas\bf_hana_query_ejemplo.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="BF_SQL_HANA_GET_SERIES" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\busquedas\bf_sql_hana_get_series.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="BF_SQL_QUERY_EJEMPLO" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\busquedas\bf_sql_query_ejemplo.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="frmConfiguracion" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\forms\frmConfiguracion.srf;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="frmPCosto" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\forms\frmPCosto.srf;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="frmPIngreso" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\forms\frmPIngreso.srf;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="frmRepCosto" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\forms\frmRepCosto.srf;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="frmRepError" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\forms\frmreperror.srf;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="frmRepIngreso" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\forms\frmRepIngreso.srf;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="frmRepVencido" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\forms\frmrepvencido.srf;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="frmRevertirAsiento" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\forms\frmRevertirAsiento.srf;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-16</value>
+  </data>
+  <data name="mss" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\mss.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="MSS_IC_ACT_OPER_FACTURADO" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\MSS_IC_ACT_OPER_FACTURADO.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MSS_IC_LST_ASIENTOS_FACT" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\MSS_IC_LST_ASIENTOS_FACT.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MSS_IC_LST_FACTURAS_OPERACIONES" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\mss_ic_lst_facturas_operaciones.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MSS_IC_LST_OPERACIONES" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\MSS_IC_LST_OPERACIONES.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MSS_IC_LST_OPERACIONES_PROV" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\mss_ic_lst_operaciones_prov.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MSS_IC_LST_OPERACIONES_PROVXENTRADA" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\mss_ic_lst_operaciones_provxentrada.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-8</value>
+  </data>
+  <data name="MSS_IC_LST_OPER_DETALLE" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\MSS_IC_LST_OPER_DETALLE.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MSS_IC_LST_OPER_FACTURADO" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\MSS_IC_LST_OPER_FACTURADO.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MSS_IC_REP_DET_ERROR" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\mss_ic_rep_det_error.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MSS_IC_REP_DET_PROVISION" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\mss_ic_rep_det_provision.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MSS_IC_REP_DET_PROV_ING_COS" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\mss_ic_rep_det_prov_ing_cos.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MSS_IC_REP_PROV_ING_COS" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\MSS_IC_REP_PROV_ING_COS.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="MSS_RPT_Test" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\reportes\mss_rpt_test.rpt;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="MSS_RPT_Test1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\reportes\mss_rpt_test.cs;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;utf-8</value>
+  </data>
+  <data name="PA_HANA_CONSULTA_EJEMPLO" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\pa_hana_consulta_ejemplo.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+  <data name="PA_SQL_Consulta_Ejemplo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\recursos\procedimientos\pa_sql_consulta_ejemplo.sql;System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089;Windows-1252</value>
+  </data>
+</root>

@@ -1,0 +1,79 @@
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.exe
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.deps.json
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.runtimeconfig.json
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.runtimeconfig.dev.json
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.dll
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\ref\WinFormSistemaCore.dll
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.pdb
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\RestSharp.dll
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csprojAssemblyReference.cache
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.FormConsulta.resources
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.GenerateResource.cache
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.AssemblyInfoInputs.cache
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.AssemblyInfo.cs
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.CoreCompileInputs.cache
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.CopyComplete
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.dll
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\ref\WinFormSistemaCore.dll
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.pdb
+D:\MSS\ADDON_CONFIGURACION\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.genruntimeconfig.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.exe
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.deps.json
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.runtimeconfig.json
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.runtimeconfig.dev.json
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\ref\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.pdb
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\bin\Debug\net5.0-windows\RestSharp.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.FormConsulta.resources
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.GenerateResource.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.AssemblyInfoInputs.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.AssemblyInfo.cs
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.CoreCompileInputs.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.CopyComplete
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\ref\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.pdb
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnTemplateV1\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.genruntimeconfig.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.exe
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.deps.json
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.runtimeconfig.json
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.runtimeconfig.dev.json
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\ref\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.pdb
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\RestSharp.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.AssemblyReference.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.FormConsulta.resources
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.GenerateResource.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.AssemblyInfoInputs.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.AssemblyInfo.cs
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.CoreCompileInputs.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.CopyComplete
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\ref\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.pdb
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\CAPACITACION_20223105\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.genruntimeconfig.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.exe
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.deps.json
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.runtimeconfig.json
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.runtimeconfig.dev.json
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\ref\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\WinFormSistemaCore.pdb
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\bin\Debug\net5.0-windows\RestSharp.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.FormConsulta.resources
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.GenerateResource.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.AssemblyInfoInputs.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.AssemblyInfo.cs
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.CoreCompileInputs.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.CopyComplete
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\ref\WinFormSistemaCore.dll
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.pdb
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.genruntimeconfig.cache
+C:\Users\Seidor10\Documents\ADDON INGRESOS COSTOS\MSSAddOnIngresosCostos\WinFormSistemaCore\obj\Debug\net5.0-windows\WinFormSistemaCore.csproj.AssemblyReference.cache

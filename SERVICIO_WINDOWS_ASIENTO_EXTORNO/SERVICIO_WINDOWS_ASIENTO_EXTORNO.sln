@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31829.152
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SERVICIO_WINDOWS_ASIENTO_EXTORNO", "SERVICIO_WINDOWS_ASIENTO_EXTORNO\SERVICIO_WINDOWS_ASIENTO_EXTORNO.csproj", "{F99CCCDD-07F5-4E29-892F-070ED966E9AD}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Instalador", "Instalador\Instalador.vdproj", "{639542C2-80C4-40E1-A307-1336E076AC0E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F99CCCDD-07F5-4E29-892F-070ED966E9AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F99CCCDD-07F5-4E29-892F-070ED966E9AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F99CCCDD-07F5-4E29-892F-070ED966E9AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F99CCCDD-07F5-4E29-892F-070ED966E9AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{639542C2-80C4-40E1-A307-1336E076AC0E}.Debug|Any CPU.ActiveCfg = Debug
+		{639542C2-80C4-40E1-A307-1336E076AC0E}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A61EF952-C1FC-44A3-809B-2652E24B5EB9}
+	EndGlobalSection
+EndGlobal

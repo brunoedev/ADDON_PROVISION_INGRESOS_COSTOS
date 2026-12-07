@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "nDnTf2gcu/o6tmyJNhfKRr7MEk8q+fOXxidCidzhh74AybGW+7zzaIHkBk98nOzUtPmacnDNN7Qf3pvBlDyCVg==",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Seidor10\\Documents\\REPOSITORIO\\ADDON PROVISION IC\\MSSAddOnIngresosCostos\\WinFormSistemaCore\\WinFormSistemaCore.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1105",
+      "level": "Error",
+      "message": "No se puede leer la información del proyecto de \"WinFormSistemaCore\": Identificador de marco de trabajo no válido \"\"."
+    }
+  ]
+}

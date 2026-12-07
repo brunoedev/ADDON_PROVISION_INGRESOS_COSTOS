@@ -1,0 +1,1 @@
+select 'Test BF' as "Respuesta" from DUMMY;

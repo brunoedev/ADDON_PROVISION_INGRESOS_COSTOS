@@ -1,0 +1,1 @@
+SELECT "Series", "SeriesName", "ObjectCode" FROM NNM1;

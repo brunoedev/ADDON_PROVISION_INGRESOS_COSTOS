@@ -1,0 +1,283 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5F1CB5D1-0243-45BE-B285-EB5987DB3FC4}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>MSSAddOnIngresosCostos</RootNamespace>
+    <AssemblyName>MSSAddOnIngresosCostos</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <HintPath>..\packages\log4net.2.0.8\lib\net45-full\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="RestSharp, Version=106.0.0.0, Culture=neutral, PublicKeyToken=598062e77f915f75, processorArchitecture=MSIL">
+      <HintPath>..\packages\RestSharp.106.0.0\lib\net452\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.IO, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.4.3.0\lib\net462\System.IO.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Net.Http, Version=4.1.1.2, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Net.Http.4.3.3\lib\net46\System.Net.Http.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.4.3.0\lib\net462\System.Runtime.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Runtime.Serialization.Primitives, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.Serialization.Primitives.4.3.0\lib\net46\System.Runtime.Serialization.Primitives.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Algorithms.4.3.0\lib\net463\System.Security.Cryptography.Algorithms.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Encoding.4.3.0\lib\net46\System.Security.Cryptography.Encoding.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Primitives.4.3.0\lib\net46\System.Security.Cryptography.Primitives.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.X509Certificates.4.3.0\lib\net461\System.Security.Cryptography.X509Certificates.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Aplicacion.cs" />
+    <Compile Include="bl\FacturasXSJS.cs" />
+    <Compile Include="bl\OperacionesXSJS.cs" />
+    <Compile Include="entity\AsientoContableDE.cs" />
+    <Compile Include="entity\CentroCostoDE.cs" />
+    <Compile Include="entity\ConfiguracionDE.cs" />
+    <Compile Include="entity\FacturaNotaCreditoDE.cs" />
+    <Compile Include="entity\FacturaNotaCreditoDetalleDE.cs" />
+    <Compile Include="entity\FacturaNotaOperacionDE.cs" />
+    <Compile Include="entity\FacturasXSJSDE.cs" />
+    <Compile Include="entity\OperacionDetalleDE.cs" />
+    <Compile Include="entity\OperacionReprovisionarDE.cs" />
+    <Compile Include="entity\OperacionXSJSDE.cs" />
+    <Compile Include="entity\PeriodoDE.cs" />
+    <Compile Include="entity\OperacionDE.cs" />
+    <Compile Include="entity\ReporteOperacionDE.cs" />
+    <Compile Include="formularios\FrmConfiguracion.cs" />
+    <Compile Include="formularios\FrmPCosto.cs" />
+    <Compile Include="formularios\FrmPIngreso.cs" />
+    <Compile Include="formularios\FrmRepCosto.cs" />
+    <Compile Include="formularios\FrmRepError.cs" />
+    <Compile Include="formularios\FrmRepIngreso.cs" />
+    <Compile Include="formularios\FrmRepVencidos.cs" />
+    <Compile Include="formularios\FrmRevertirAsiento.cs" />
+    <Compile Include="funciones\Comunes.cs" />
+    <Compile Include="funciones\EventosAplicacion.cs" />
+    <Compile Include="funciones\Consultas.cs" />
+    <Compile Include="funciones\EstructuraDatos.cs" />
+    <Compile Include="funciones\IForm.cs" />
+    <Compile Include="funciones\LogHelper.cs" />
+    <Compile Include="funciones\MaestraMoneda.cs" />
+    <Compile Include="funciones\MenuAddOn.cs" />
+    <Compile Include="funciones\BarraEstado.cs" />
+    <Compile Include="modelos\addon\AsientoContableDto.cs" />
+    <Compile Include="modelos\addon\ComentarioDto.cs" />
+    <Compile Include="modelos\addon\ConfiguracionDto.cs" />
+    <Compile Include="modelos\addon\ConfiguracionModel.cs" />
+    <Compile Include="modelos\addon\InvoiceCreditMemoDto.cs" />
+    <Compile Include="modelos\addon\JournalEntryDto.cs" />
+    <Compile Include="modelos\addon\ProvisionCostoDto.cs" />
+    <Compile Include="modelos\addon\ProvisionICDto.cs" />
+    <Compile Include="modelos\addon\ProvisionIngresoDto.cs" />
+    <Compile Include="modelos\addon\ProvisionReporteDto.cs" />
+    <Compile Include="modelos\EsquemaFinal.cs" />
+    <Compile Include="modelos\ListValues.cs" />
+    <Compile Include="modelos\MenuFinal.cs" />
+    <Compile Include="modelos\pas\ConfiguracionPA.cs" />
+    <Compile Include="modelos\sap\SAPBusquedaFormateada.cs" />
+    <Compile Include="modelos\sap\SAPColumna.cs" />
+    <Compile Include="modelos\sap\SAPMenu.cs" />
+    <Compile Include="modelos\sap\SAPProcAlmacenado.cs" />
+    <Compile Include="modelos\sap\SAPReporte.cs" />
+    <Compile Include="modelos\sap\SAPTabla.cs" />
+    <Compile Include="modelos\sap\SAPUDO.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="recursos\reportes\Informe Acta Entrega Devolucionv2.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Informe Acta Entrega Devolucionv2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="recursos\reportes\MSS_RPT_Test.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>MSS_RPT_Test.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="xsjs\RestCall.cs" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="recursos\reportes\Informe Acta Entrega Devolucionv2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Informe Acta Entrega Devolucionv2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="recursos\reportes\MSS_RPT_Test.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>MSS_RPT_Test.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="recursos\busquedas\BF_SQL_HANA_GET_SERIES.sql" />
+    <Content Include="recursos\busquedas\BF_SQL_QUERY_EJEMPLO.sql" />
+    <Content Include="recursos\busquedas\BF_HANA_QUERY_EJEMPLO.sql" />
+    <None Include="recursos\forms\frmPCosto.srf" />
+    <None Include="recursos\forms\frmPIngreso.srf" />
+    <None Include="recursos\forms\frmRepCosto.srf" />
+    <None Include="recursos\forms\frmRepIngreso.srf" />
+    <None Include="recursos\forms\frmRevertirAsiento.srf" />
+    <None Include="recursos\forms\frmConfiguracion.srf" />
+    <Content Include="recursos\forms\frmRepError.srf" />
+    <Content Include="recursos\forms\frmRepVencido.srf" />
+    <Content Include="recursos\mss.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="recursos\procedimientos\MSS_IC_REP_PROV_ING_COS.sql" />
+    <None Include="recursos\procedimientos\MSS_IC_REVERTIR_ASIENTOS.sql" />
+    <None Include="recursos\procedimientos\MSS_IC_ACT_OPER_FACTURADO.sql" />
+    <None Include="recursos\procedimientos\MSS_IC_LST_OPER_FACTURADO.sql" />
+    <None Include="recursos\procedimientos\MSS_IC_LST_ASIENTOS_FACT.sql" />
+    <None Include="recursos\procedimientos\MSS_IC_LST_OPERACIONES.sql" />
+    <None Include="recursos\procedimientos\MSS_IC_LST_OPER_DETALLE.sql" />
+    <Content Include="recursos\procedimientos\MSS_IC_LST_FACTURAS_OPERACIONES.sql" />
+    <Content Include="recursos\procedimientos\MSS_IC_LST_OPERACIONES_PROV.sql" />
+    <Content Include="recursos\procedimientos\MSS_IC_LST_OPERACIONES_PROVXENTRADA.sql" />
+    <Content Include="recursos\procedimientos\MSS_IC_REP_DET_ERROR.sql" />
+    <Content Include="recursos\procedimientos\MSS_IC_REP_DET_PROVISION.sql" />
+    <Content Include="recursos\procedimientos\MSS_IC_REP_DET_PROV_ING_COS.sql" />
+    <Content Include="recursos\procedimientos\PA_HANA_Consulta_Ejemplo.sql" />
+    <Content Include="recursos\procedimientos\PA_SQL_Consulta_Ejemplo.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="modelos\bfs\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="SAPbobsCOM">
+      <Guid>{FC8030BE-F5D2-4B8E-8F92-44228FE30100}</Guid>
+      <VersionMajor>10</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="SAPbouiCOM">
+      <Guid>{6048236A-956D-498D-A6F1-9C81C13AB6E8}</Guid>
+      <VersionMajor>10</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

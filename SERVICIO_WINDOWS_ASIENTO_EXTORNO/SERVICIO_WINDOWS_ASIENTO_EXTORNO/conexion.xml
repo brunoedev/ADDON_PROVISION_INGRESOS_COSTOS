@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Connection>
+
+	<HANA>
+		<BaseUrl>http://ecs-dbs-atsa:8000/MSS_PROV/service</BaseUrl>
+		<UrlServiceLayer>https://ecs-dbs-atsa:50000/b1s/v1</UrlServiceLayer>
+
+		<GetEmpresa>company/getCompany.xsjs</GetEmpresa>
+
+		<GetPeriodo>period/getPeriodo.xsjs</GetPeriodo>
+
+		<GetProvisionIC>journalentry/getAsientos_v7.xsjs</GetProvisionIC>
+		<GetUpdateAsientoRev>operation/updateAsiRev_v7.xsjs</GetUpdateAsientoRev>
+		<GetUpdateOperFact>operation/updateOperFact_v7.xsjs</GetUpdateOperFact>
+		<GetUpdateOpeCan>operation/updateOpeCan_v3.xsjs</GetUpdateOpeCan>
+		<GetUpdateOpeCanxCode>operation/updateOpeCan_v4xCode.xsjs</GetUpdateOpeCanxCode>
+		<GetSelectOpeCan>operation/selectOpeCan.xsjs</GetSelectOpeCan>
+		<GetUpdateOpeCanReprovisionar>operation/updateOpeCanReprovisionar.xsjs</GetUpdateOpeCanReprovisionar>
+		<GetAsientoVencido>journalentry/getAsiVencido_v4.xsjs</GetAsientoVencido>
+		<GetAsientoExtorno>journalentry/getAsientoExtorno.xsjs</GetAsientoExtorno>
+		<GetAsientoDetalle>journalentry/getAsientoDetalle.xsjs</GetAsientoDetalle>
+		<GetUpdateFactNota>operation/updateFactNota.xsjs</GetUpdateFactNota>
+		<GetUpdateAsiento>operation/updateAsiento.xsjs</GetUpdateAsiento>
+
+		<GetSelectOperFact>operation/QAselectOperFact_v7.xsjs</GetSelectOperFact>
+		<GetSelectOperFactCancel>operation/selectOperFactCancel_v4.xsjs</GetSelectOperFactCancel>
+		<GetSelectFactNota>operation/selectFactNota_v7.xsjs</GetSelectFactNota>
+		<GetSelectItemsFact>operation/selectItemsFact.xsjs</GetSelectItemsFact>
+		<GetselectAccountCode>config/selectAccountCode.xsjs</GetselectAccountCode>
+		<GetselectAdministration>config/selectAdministration.xsjs</GetselectAdministration>
+		<GetAsientoCancelado>journalentry/getAsientoCancelado.xsjs</GetAsientoCancelado>
+		<GetUpdateOperError>operation/updateOperError.xsjs</GetUpdateOperError>
+		<RevertirXVencimiento>N</RevertirXVencimiento>
+		<GetSelectRate>config/selectRate.xsjs</GetSelectRate>
+		<GetSelectRatexFecha>config/selectRatexFecha.xsjs</GetSelectRatexFecha>
+		<GetAddOnConfig>config/selectAddOnConfig.xsjs</GetAddOnConfig>
+		<GetSelectFactPreProvision>operation/selectFactPreProvision.xsjs</GetSelectFactPreProvision>
+		<Json>C:\MSS_WS_MSSIC\Json</Json>
+
+	</HANA>
+
+</Connection>
